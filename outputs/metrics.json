@@ -1,0 +1,71 @@
+{
+  "dataset_rows": 500,
+  "dataset_columns": 11,
+  "train_rows": 400,
+  "test_rows": 100,
+  "missing_values_before_imputation": {
+    "bedrooms": 14,
+    "bathrooms": 12,
+    "age_years": 24,
+    "garage_spaces": 14,
+    "lot_size_sqft": 27,
+    "neighborhood": 8
+  },
+  "metrics": {
+    "rmse": 23417.00039638031,
+    "mae": 19488.33553034114,
+    "r2": 0.9660694063684764
+  },
+  "intercept": 66415.22059724218,
+  "coefficients": [
+    {
+      "feature": "neighborhood_Rural",
+      "coefficient": -32939.22582808947
+    },
+    {
+      "feature": "neighborhood_Urban",
+      "coefficient": 29724.960258345825
+    },
+    {
+      "feature": "bathrooms",
+      "coefficient": 17857.6826783102
+    },
+    {
+      "feature": "garage_spaces",
+      "coefficient": 14988.729351719632
+    },
+    {
+      "feature": "bedrooms",
+      "coefficient": 11800.780677042414
+    },
+    {
+      "feature": "stories",
+      "coefficient": 9860.056737736444
+    },
+    {
+      "feature": "condition_score",
+      "coefficient": 7054.380053987218
+    },
+    {
+      "feature": "distance_to_city_miles",
+      "coefficient": -3267.1342344155114
+    },
+    {
+      "feature": "neighborhood_Suburban",
+      "coefficient": 3214.265569743691
+    },
+    {
+      "feature": "age_years",
+      "coefficient": -1061.5174770030162
+    },
+    {
+      "feature": "area_sqft",
+      "coefficient": 148.99963834205468
+    },
+    {
+      "feature": "lot_size_sqft",
+      "coefficient": 2.7575649494665413
+    }
+  ],
+  "plot_path": "C:\\Users\\USER\\Desktop\\SkillPilot\\Task16\\outputs\\model_evaluation.png"
+}
